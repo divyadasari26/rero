@@ -1,0 +1,17 @@
+POST http://localhost:8080/auth/register
+Content-Type: application/json
+
+{
+  "name": "Divya",
+  "email": "divya@gmail.com",
+  "password": "123456"
+}
+
+###
+POST http://localhost:8080/auth/login
+Content-Type: application/json
+
+{
+  "email": "divya@gmail.com",
+  "password": "123456"
+}

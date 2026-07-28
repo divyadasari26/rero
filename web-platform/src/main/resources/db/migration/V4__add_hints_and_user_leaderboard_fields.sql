@@ -1,0 +1,3 @@
+ALTER TABLE problems ADD COLUMN hints TEXT;
+ALTER TABLE users ADD COLUMN total_submissions INT DEFAULT 0;
+ALTER TABLE users ADD COLUMN last_submission_time TIMESTAMP NULL DEFAULT NULL;
